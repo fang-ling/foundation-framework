@@ -32,6 +32,7 @@
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableDictionary.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableSet.h>
 #import <FoundationFramework/Fundamentals/Collections/PurgeableCollections/FoundationCache.h>
+#import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNull.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationTimeInterval.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/BinaryData/FoundationData.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber.h>
