@@ -51,6 +51,7 @@
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationHTTPURLResponse.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationMutableURLRequest.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationURLRequest.h>
+#import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationURLRequestCachePolicy.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationURLResponse.h>
 
 #import <FoundationFramework/FoundationAvailability.h>
