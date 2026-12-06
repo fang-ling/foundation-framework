@@ -27,6 +27,8 @@
 
 #define FOUNDATION_ENUM NS_ENUM
 
+#define FOUNDATION_TYPED_ENUM NS_TYPED_ENUM
+
 #endif
 
 #endif

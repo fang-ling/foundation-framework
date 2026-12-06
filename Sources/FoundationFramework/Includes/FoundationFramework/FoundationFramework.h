@@ -44,6 +44,7 @@
 #import <FoundationFramework/Fundamentals/StringsAndText/Characters/FoundationCharacterSet.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/Localization/FoundationLocalizedStringFromTableInBundle.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/Strings/FoundationString.h>
+#import <FoundationFramework/Fundamentals/StringsAndText/Strings/FoundationStringEncoding.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/StringsWithMetadata/FoundationAttributedString.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/StringsWithMetadata/FoundationMutableAttributedString.h>
 
