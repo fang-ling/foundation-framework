@@ -32,12 +32,16 @@
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableDictionary.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableSet.h>
 #import <FoundationFramework/Fundamentals/Collections/Indexes/FoundationIndexPath.h>
+#import <FoundationFramework/Fundamentals/Collections/Indexes/FoundationMutableIndexSet.h>
+#import <FoundationFramework/Fundamentals/Collections/Iteration/FoundationFastEnumeration.h>
 #import <FoundationFramework/Fundamentals/Collections/PurgeableCollections/FoundationCache.h>
+#import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNotFound.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNull.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationTimeInterval.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/BinaryData/FoundationData.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Ranges/FoundationRange.h>
+#import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/UniqueIdentifiers/FoundationUUID.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURL.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURLComponents.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURLQueryItem.h>
