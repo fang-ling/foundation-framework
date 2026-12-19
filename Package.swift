@@ -27,7 +27,8 @@ let package = Package(
   ],
   dependencies: [
     .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0"),
-    .package(path: "../objective-c-framework")
+    .package(path: "../objective-c-framework"),
+    .package(path: "../testing-framework")
   ],
   targets: [
     .target(
@@ -41,7 +42,8 @@ let package = Package(
     .testTarget(
       name: "FoundationFrameworkTests",
       dependencies: [
-        "FoundationFramework"
+        "FoundationFramework",
+        .product(name: "TestingFramework", package: "testing-framework")
       ]
     )
   ]
