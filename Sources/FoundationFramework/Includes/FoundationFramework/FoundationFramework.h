@@ -38,6 +38,7 @@
 #import <FoundationFramework/Fundamentals/Collections/PurgeableCollections/FoundationCache.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNotFound.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNull.h>
+#import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationDate.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationTimeInterval.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/BinaryData/FoundationData.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber.h>
