@@ -1,9 +1,9 @@
 /*===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*
  *
- *  FoundationDummy.c
+ *  FoundationDictionary+Addition.m
  *  foundation-framework
  *
- *  Created by Fang Ling on 2026/10/31.
+ *  Created by Fang Ling on 2026/12/19.
  *
  *  This source file is part of the FoundationFramework open source project
  *
@@ -15,3 +15,29 @@
  *  SPDX-License-Identifier: Apache-2.0
  *
  *===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*/
+
+#import "FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationDictionary+Addition.h"
+
+#import <ObjectiveCFramework/ObjectiveCFramework.h>
+
+C_ASSUME_NONNULL_BEGIN
+
+C_IGNORE_DIAGNOSTIC_BEGIN
+C_IGNORE_DIAGNOSTIC("-Wauto-var-id")
+
+@implementation FoundationDictionary (Addition)
+
+- (nullable ObjectiveCAnyObject)objectOfClass:(Class)class forKey:(ObjectiveCAnyObject)key {
+  let value = self[key];
+  if (![value isKindOfClass:class]) {
+    return naught;
+  }
+
+  return value;
+}
+
+@end
+
+C_IGNORE_DIAGNOSTIC_END
+
+C_ASSUME_NONNULL_END

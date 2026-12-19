@@ -28,6 +28,7 @@
 
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationArray.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationDictionary.h>
+#import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationDictionary+Addition.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableArray.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableDictionary.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableSet.h>

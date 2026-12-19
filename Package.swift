@@ -26,13 +26,15 @@ let package = Package(
     .library(name: "FoundationFramework", targets: ["FoundationFramework"])
   ],
   dependencies: [
-    .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0")
+    .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0"),
+    .package(path: "../objective-c-framework")
   ],
   targets: [
     .target(
       name: "FoundationFramework",
       dependencies: [
-        .product(name: "CFramework", package: "c-framework")
+        .product(name: "CFramework", package: "c-framework"),
+        .product(name: "ObjectiveCFramework", package: "objective-c-framework")
       ],
       publicHeadersPath: "Includes"
     ),
