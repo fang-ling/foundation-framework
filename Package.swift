@@ -28,7 +28,7 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/fang-ling/c-framework.git", from: "0.0.0-snapshot.0"),
     .package(url: "https://git.fangling.dev/fangling/objective-c-framework.git", from: "0.0.0-snapshot.0"),
-    .package(path: "../testing-framework")
+    .package(url: "https://github.com/fang-ling/testing-framework.git", from: "0.0.0-snapshot.0")
   ],
   targets: [
     .target(
