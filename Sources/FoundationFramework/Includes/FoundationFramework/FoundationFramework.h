@@ -28,6 +28,7 @@
 
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationArray.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationDictionary.h>
+#import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationDictionary+Addition.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableArray.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableDictionary.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationMutableSet.h>
@@ -37,6 +38,9 @@
 #import <FoundationFramework/Fundamentals/Collections/PurgeableCollections/FoundationCache.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNotFound.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNull.h>
+#import <FoundationFramework/Fundamentals/DatesAndTimes/DateFormatting/FoundationDateFormatter.h>
+#import <FoundationFramework/Fundamentals/DatesAndTimes/DateFormatting/FoundationDateFormatterStyle.h>
+#import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationDate.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationTimeInterval.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/BinaryData/FoundationData.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber.h>
@@ -46,6 +50,8 @@
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURLComponents.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURLQueryItem.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/Characters/FoundationCharacterSet.h>
+#import <FoundationFramework/Fundamentals/StringsAndText/Localization/FoundationLocale.h>
+#import <FoundationFramework/Fundamentals/StringsAndText/Localization/FoundationLocaleKey.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/Localization/FoundationLocalizedStringFromTableInBundle.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/Strings/FoundationString.h>
 #import <FoundationFramework/Fundamentals/StringsAndText/Strings/FoundationStringEncoding.h>

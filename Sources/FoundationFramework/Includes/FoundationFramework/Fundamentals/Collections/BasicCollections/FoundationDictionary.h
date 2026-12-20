@@ -25,11 +25,16 @@
 
 #import <Foundation/Foundation.h>
 
-/**
- * A static collection of objects associated with unique keys.
- */
-typedef NSDictionary FoundationDictionary;
+#endif
+
+C_ASSUME_NONNULL_BEGIN
+
+#if C_TARGET_OS_APPLE
+
+@compatibility_alias FoundationDictionary NSDictionary;
 
 #endif
+
+C_ASSUME_NONNULL_END
 
 #endif

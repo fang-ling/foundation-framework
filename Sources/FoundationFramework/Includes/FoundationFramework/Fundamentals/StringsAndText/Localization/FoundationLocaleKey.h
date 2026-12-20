@@ -1,9 +1,9 @@
 /*===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*
  *
- *  FoundationDummy.c
+ *  FoundationLocaleKey.h
  *  foundation-framework
  *
- *  Created by Fang Ling on 2026/10/31.
+ *  Created by Fang Ling on 2026/12/20.
  *
  *  This source file is part of the FoundationFramework open source project
  *
@@ -15,3 +15,26 @@
  *  SPDX-License-Identifier: Apache-2.0
  *
  *===----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------===*/
+
+#ifndef FOUNDATION_LOCALE_KEY_H
+#define FOUNDATION_LOCALE_KEY_H
+
+#import <CFramework/CFramework.h>
+
+#if C_TARGET_OS_APPLE
+
+#import <Foundation/Foundation.h>
+
+#endif
+
+C_ASSUME_NONNULL_BEGIN
+
+#if C_TARGET_OS_APPLE
+
+#define FoundationLocaleLanguageCode NSLocaleLanguageCode
+
+#endif
+
+C_ASSUME_NONNULL_END
+
+#endif
