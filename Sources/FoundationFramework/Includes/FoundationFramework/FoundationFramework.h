@@ -46,6 +46,7 @@
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationTimeInterval.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/BinaryData/FoundationData.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber.h>
+#import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber+Addition.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Ranges/FoundationRange.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/UniqueIdentifiers/FoundationUUID.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURL.h>
