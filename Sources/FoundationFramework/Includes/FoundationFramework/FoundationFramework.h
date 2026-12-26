@@ -39,6 +39,7 @@
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNotFound.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNull.h>
 #import <FoundationFramework/Fundamentals/DataFormatting/DataSizes/FoundationByteCountFormatter.h>
+#import <FoundationFramework/Fundamentals/DataFormatting/DataSizes/FoundationByteCountFormatterCountStyle.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateFormatting/FoundationDateFormatter.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateFormatting/FoundationDateFormatterStyle.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationDate.h>
