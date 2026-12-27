@@ -38,12 +38,15 @@
 #import <FoundationFramework/Fundamentals/Collections/PurgeableCollections/FoundationCache.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNotFound.h>
 #import <FoundationFramework/Fundamentals/Collections/SpecialSemanticValues/FoundationNull.h>
+#import <FoundationFramework/Fundamentals/DataFormatting/DataSizes/FoundationByteCountFormatter.h>
+#import <FoundationFramework/Fundamentals/DataFormatting/DataSizes/FoundationByteCountFormatterCountStyle.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateFormatting/FoundationDateFormatter.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateFormatting/FoundationDateFormatterStyle.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationDate.h>
 #import <FoundationFramework/Fundamentals/DatesAndTimes/DateRepresentations/FoundationTimeInterval.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/BinaryData/FoundationData.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber.h>
+#import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Numbers/FoundationNumber+Addition.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/Ranges/FoundationRange.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/UniqueIdentifiers/FoundationUUID.h>
 #import <FoundationFramework/Fundamentals/NumbersDataAndBasicValues/URLs/FoundationURL.h>
@@ -62,6 +65,7 @@
 #import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSession.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSessionConfiguration.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSessionDataTask.h>
+#import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSessionUploadTask.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationHTTPURLResponse.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationMutableURLRequest.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/RequestsAndResponses/FoundationURLRequest.h>
