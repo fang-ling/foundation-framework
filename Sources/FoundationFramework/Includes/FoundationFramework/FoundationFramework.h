@@ -25,6 +25,7 @@
 #import <FoundationFramework/AppSupport/TaskManagement/Scheduling/FoundationTimer.h>
 
 #import <FoundationFramework/FilesAndDataPersistence/ArchivesAndSerialization/JSON/FoundationJSONSerialization.h>
+#import <FoundationFramework/FilesAndDataPersistence/FileSystem/FileSystemOperations/FoundationFileAttributeKey.h>
 #import <FoundationFramework/FilesAndDataPersistence/FileSystem/FileSystemOperations/FoundationFileManager.h>
 
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationArray.h>
