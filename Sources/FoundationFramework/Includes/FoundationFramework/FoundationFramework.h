@@ -65,6 +65,8 @@
 #import <FoundationFramework/Fundamentals/StringsAndText/StringsWithMetadata/FoundationMutableAttributedString.h>
 
 #import <FoundationFramework/LowLevelUtilities/ProcessesAndThreads/FoundationThread.h>
+#import <FoundationFramework/LowLevelUtilities/ObjectRuntime/MemoryManagement/CoreFoundationARCIntegration/FoundationCoreFoundationBridgingRelease.h>
+
 #import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSession.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSessionConfiguration.h>
 #import <FoundationFramework/Networking/URLLoadingSystem/Essentials/FoundationURLSessionDataTask.h>
