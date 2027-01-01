@@ -7,7 +7,7 @@
  *
  *  This source file is part of the FoundationFramework open source project
  *
- *  Copyright (c) 2025-2026 Fang Ling <fangling@fangl.ing>
+ *  Copyright (c) 2025-2027 Fang Ling <fangling@fangl.ing>
  *  Licensed under Apache License v2.0
  *
  *  See LICENSE for license information
@@ -27,6 +27,7 @@
 #import <FoundationFramework/FilesAndDataPersistence/ArchivesAndSerialization/JSON/FoundationJSONSerialization.h>
 #import <FoundationFramework/FilesAndDataPersistence/FileSystem/FileSystemOperations/FoundationFileAttributeKey.h>
 #import <FoundationFramework/FilesAndDataPersistence/FileSystem/FileSystemOperations/FoundationFileManager.h>
+#import <FoundationFramework/FilesAndDataPersistence/FileSystem/ManagedFileAccess/FoundationFileHandle.h>
 
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationArray.h>
 #import <FoundationFramework/Fundamentals/Collections/BasicCollections/FoundationDictionary.h>
